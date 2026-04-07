@@ -1,0 +1,28 @@
+SĀKUMS Sviestmaizes_pagatavošana
+    
+    PAŅEMT divas maizes šķēles
+    
+    JAUTĀJUMS: Vai maize ir jāgrauzdē?
+    JA "Jā":
+        IELIKT maizi tosterī
+        GAIDĪT, kamēr maize ir gatava
+        IZŅEMT maizi no tostera
+    CITĀDI:
+        TURPINĀT ar svaigu maizi
+    
+	PAŅEMT sviestu
+    UZSMĒRĒT sviestu uz abām šķēlēm
+    
+    PAŅEMT desu un sieru
+    UZLIKT sieru un desu uz vienas šķēles
+    
+    JAUTĀJUMS: Vai pievienot mērci?
+    JA "Jā":
+        UZLIET mērci uz desas
+    
+    UZLIKT otru maizes šķēli pa virsu
+    SADALĪT maizi uz pusēm (pēc izvēles)
+    
+    PASNIEGT sviestmaizi
+    
+BEIGAS

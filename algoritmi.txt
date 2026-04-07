@@ -1,0 +1,34 @@
+Pieslēgšanās e-pastam
+
+Procesa apraksts
+Lai piekļūtu savam e-pastam, vispirms ir jāatver interneta pārlūks un jādodas uz attiecīgā pakalpojuma sniedzēja lapu. Tur ir jāievada savs lietotāja vārds, kas parasti ir e-pasta adrese. Pēc tam sistēma prasa paroli. Ja parole ir pareiza, lietotājs tiek ielaists savā pastkastītē, bet, ja tā ir kļūdaina, sistēma liek mēģināt vēlreiz vai piedāvā atjaunot piekļuvi. Process noslēdzas brīdī, kad ekrānā parādās saņemto vēstuļu saraksts.
+
+Algoritms: Pieslēgšanās e-pastam
+1. Atvērt interneta pārlūku.
+2. Ierakstīt adrešu joslā e-pasta servisa adresi (piemēram, gmail.com) un nospiest Enter.
+3. Ievadīt lietotājvārdu vai e-pasta adresi tam paredzētajā laukā.
+4. Noklikšķināt uz pogas "Tālāk" vai "Turpināt".
+5. Ievadīt paroli.
+6. Pārbaudīt nosacījumu: Vai ievadītā parole ir pareiza?
+- Ja JĀ: Turpināt uz 7. soli.
+- Ja NĒ: Atgriezties uz 5. soli un rādīt kļūdas paziņojumu.
+7. Pagaidīt, kamēr ielādējas lietotāja saskarne.
+8. Process beidzas, kad tiek parādīta sadaļa "Inbox".
+
+
+---
+Kafijas iegāde
+Procesa apraksts
+Viss sākas ar to, ka tiek izvēlēta vieta, kur kafiju nopirkt. Pieejot pie kases vai aparāta, ir jāizlemj, kādu kafiju gribas un cik lielu krūzi vajadzēs. Kad izvēle izdarīta, par to ir jāsamaksā. Ja maksājums izdodas, kafiju pagatavo un saņem, bet, ja naudas nepietiek vai karte nestrādā, process diemžēl beidzas bez kafijas. Viss noslēdzas brīdī, kad kafija ir rokās.
+
+Algoritms: Kafijas iegāde
+1. Aiziet līdz kafijas tirdzniecības vietai.
+2. Izvēlēties kafijas veidu (piemēram, melna kafija vai latte).
+3. Izvēlēties krūzītes izmēru.
+4. Veikt apmaksu (ar karti, skaidru naudu vai telefonu).
+5. Pārbaudīt nosacījumu: Vai maksājums ir apstiprināts?
+- Ja JĀ: Gaidīt, kamēr kafija tiek pagatavota.
+- Ja NĒ: Atvainoties un doties prom (process beidzas bez rezultāta).
+6. Paņemt gatavo kafiju.
+7. Pievienot cukuru vai pienu, ja nepieciešams.
+8. Process beidzas, kad kafija ir saņemta un var doties tālāk.
